@@ -1,7 +1,7 @@
 BlockLocker
 ===========
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/rutgerkok/BlockLocker/build.yml?branch=master)](https://github.com/rutgerkok/BlockLocker/actions/workflows/build.yml)  [![Download at Hangar](https://img.shields.io/badge/download-hangar.papermc.io-cyan.svg)](https://hangar.papermc.io/Rutger/BlockLocker)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/rutgerkok/BlockLocker/build.yml?branch=main)](https://github.com/rutgerkok/BlockLocker/actions/workflows/build.yml)  [![Download at Hangar](https://img.shields.io/badge/download-hangar.papermc.io-cyan.svg)](https://hangar.papermc.io/Rutger/BlockLocker)
 [![Latest release](https://img.shields.io/github/release/rutgerkok/BlockLocker.svg)](https://github.com/rutgerkok/BlockLocker/releases)
 [![Commits since latest release](https://img.shields.io/github/commits-since/rutgerkok/BlockLocker/latest.svg)](https://github.com/rutgerkok/BlockLocker/releases)
 
@@ -54,7 +54,7 @@ Add the following repository to your `pom.xml` file:
 ```xml
 <repository>
 	<id>codemc-repo</id>
-	<url>https://repo.codemc.org/repository/maven-public/</url>
+	<url>https://repo.codemc.io/repository/maven-public/</url>
 </repository>
 ```
 
