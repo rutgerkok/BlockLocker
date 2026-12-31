@@ -109,11 +109,12 @@ public final class AttachedProtectionImpl extends AbstractProtection implements 
 
     @Override
     public void setOpen(boolean open, SoundCondition playSound) {
+        boolean wasOpen = isOpen();
         setBlockOpen(protectionBlock, open);
         Block supportingBlock = blockFinder.findSupportingBlock(protectionBlock);
         setBlockOpen(supportingBlock, open);
 
-        if (playSound == SoundCondition.ALWAYS && isOpen() != open) {
+        if (playSound == SoundCondition.ALWAYS && wasOpen != open) {
             Sound sound = OpenBlockSound.get(protectionBlock.getType(), open);
             protectionBlock.getWorld().playSound(protectionBlock.getLocation(), sound, 1f, 0.7f);
         }
