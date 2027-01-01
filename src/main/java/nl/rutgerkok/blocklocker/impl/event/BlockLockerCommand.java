@@ -1,6 +1,5 @@
 package nl.rutgerkok.blocklocker.impl.event;
 
-import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
@@ -8,6 +7,7 @@ import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.ConsoleCommandSender;
 import org.bukkit.command.TabExecutor;
+import org.bukkit.util.StringUtil;
 
 import com.google.common.base.Preconditions;
 
@@ -37,13 +37,10 @@ public final class BlockLockerCommand implements TabExecutor {
 
     @Override
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
-        if (args.length == 2) {
-            return null;
+        if (args.length == 1 && StringUtil.startsWithIgnoreCase("reload", args[0])) {
+            return Collections.singletonList("reload");
         }
-        if (args.length > 2) {
-            return Collections.emptyList();
-        }
-        return Arrays.asList("2", "3", "4");
+        return Collections.emptyList();
     }
 
     private boolean reloadCommand(CommandSender sender) {
