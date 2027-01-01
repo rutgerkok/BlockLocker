@@ -217,7 +217,9 @@ public final class InteractListener extends EventListener {
             boolean usedOffHand) {
         Block clickedBlock = event.getClickedBlock();
         Player player = event.getPlayer();
-        Material heldBlock = player.getInventory().getItemInMainHand().getType();
+        PlayerInventory inventory = player.getInventory();
+        ItemStack heldItem = usedOffHand ? inventory.getItemInOffHand() : inventory.getItemInMainHand();
+        Material heldBlock = heldItem.getType();
 
         // Handle lectern logic, especially if there is no book inserted.
         if (clickedBlock.getType() == Material.LECTERN) {
